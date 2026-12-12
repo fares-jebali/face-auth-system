@@ -102,7 +102,7 @@ pip install -r requirements.txt        # Python 3.10-3.12; dlib needs CMake + a 
 face-auth-gui                          # or: face-auth --help
 ```
 
-Tests and lint only need the lightweight stack (no TensorFlow, no webcam, no model download):
+The 131 tests and the lint only need the lightweight stack (no TensorFlow, no webcam, no model download):
 
 ```bash
 pip install -r requirements-dev.txt && ruff check . && pytest
